@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Section</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Shop</div>
+            <div class="cart-icon">
+                <button id="cartButton">
+                    🛒 <span id="cartCount">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="shop">
+            <h1>Our Products</h1>
+            <div class="product-grid">
+                <!-- Products will be dynamically generated here -->
+            </div>
+        </section>
+        <!-- Cart Modal -->
+        <aside id="cartModal" class="hidden">
+            <h2>Shopping Cart</h2>
+            <ul id="cartItems">
+                <!-- Cart items will be dynamically added here -->
+            </ul>
+            <div class="cart-summary">
+                <p>Subtotal: $<span id="cartSubtotal">0.00</span></p>
+                <button id="checkoutButton">Checkout</button>
+                <button id="clearCartButton">Clear Cart</button>
+            </div>
+        </aside>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
